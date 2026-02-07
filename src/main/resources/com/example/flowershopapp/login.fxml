@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.flowershopapp.Controller">
+   <children>
+      <AnchorPane fx:id="login_form" prefHeight="500.0" prefWidth="899.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <AnchorPane prefHeight="500.0" prefWidth="400.0" style="-fx-background-color: linear-gradient(to bottom right, #ffc0cb, #8b3a62 );" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <FontAwesomeIconView glyphName="LEAF" layoutX="100.0" layoutY="264.0" size="200" text="" AnchorPane.bottomAnchor="207.2" AnchorPane.leftAnchor="100.0" AnchorPane.rightAnchor="100.0" AnchorPane.topAnchor="92.57142639160156" />
+                  <Label layoutX="72.0" layoutY="307.0" text="Fresh flower shop " AnchorPane.bottomAnchor="154.6" AnchorPane.leftAnchor="72.0" AnchorPane.rightAnchor="72.80000000000001">
+                     <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="32.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="18.0" layoutY="356.0" text="management application">
+                     <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="400.0" prefHeight="500.0" prefWidth="400.0" AnchorPane.bottomAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <children>
+                  <Label layoutX="145.0" layoutY="132.0" text="Sign In" textFill="#662d60">
+                     <font>
+                        <Font name="Berlin Sans FB" size="40.0" />
+                     </font>
+                  </Label>
+                  <FontAwesomeIconView fill="#662d60" glyphName="USERS" layoutX="147.0" layoutY="107.0" size="100" />
+                  <TextField fx:id="username" layoutX="90.0" layoutY="215.0" prefHeight="28.0" prefWidth="220.0" promptText="Username " style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-border-radius: 10px; -fx-text-inner-color: #000;" AnchorPane.leftAnchor="90.0" AnchorPane.rightAnchor="89.60000000000002">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </TextField>
+                  <PasswordField fx:id="password" layoutX="90.0" layoutY="262.0" prefHeight="28.0" prefWidth="220.0" promptText="Password" style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-border-radius: 10px; -fx-text-inner-color: #000;" AnchorPane.leftAnchor="90.0" AnchorPane.rightAnchor="89.60000000000002">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </PasswordField>
+                  <Button fx:id="login_bnt" layoutX="144.0" layoutY="347.2" mnemonicParsing="false" onAction="#login" prefHeight="44.0" prefWidth="110.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #662d60); -fx-background-radius: 20px; -fx-cursor: hand;" text="Login" textFill="WHITE" AnchorPane.bottomAnchor="123.0" AnchorPane.leftAnchor="144.0" AnchorPane.rightAnchor="146.0" AnchorPane.topAnchor="347.0">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Button>
+                  <Hyperlink fx:id="create_acc" layoutX="129.0" layoutY="450.0" onAction="#changeForm" prefHeight="24.0" prefWidth="161.0" style="-fx-text-fill: #662d60; -fx-underline: false; -fx-border-color: transparent; -fx-underline: true" text="Create new Account?" AnchorPane.bottomAnchor="26.0">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="15.0" />
+                     </font>
+                  </Hyperlink>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="signup_form" onDragDetected="#signup" prefHeight="500.0" prefWidth="800.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <AnchorPane prefHeight="514.0" prefWidth="400.0" style="-fx-background-color: linear-gradient(to bottom right, #ffc0cb, #8b3a62);" AnchorPane.leftAnchor="400.0" AnchorPane.rightAnchor="0.0">
+               <children>
+                  <FontAwesomeIconView glyphName="LEAF" layoutX="100.0" layoutY="272.0" size="200" text="" />
+                  <Label layoutX="74.0" layoutY="323.0" prefHeight="39.0" prefWidth="262.0" text="Fresh flower shop ">
+                     <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="32.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="14.0" layoutY="362.0" prefHeight="38.0" prefWidth="374.0" text=" management application">
+                     <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="514.0" prefWidth="400.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="400.0">
+               <children>
+                  <Label layoutX="145.0" layoutY="132.0" text="Sign Up" textFill="#662d60">
+                     <font>
+                        <Font name="Berlin Sans FB" size="40.0" />
+                     </font>
+                  </Label>
+                  <FontAwesomeIconView fill="#662d60" glyphName="USER_PLUS" layoutX="144.0" layoutY="117.0" size="100" />
+                  <TextField fx:id="su_username" layoutX="90.0" layoutY="250.0" prefHeight="34.0" prefWidth="220.0" promptText="Username " style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-border-radius: 10px; -fx-text-inner-color: #000;" AnchorPane.leftAnchor="90.4" AnchorPane.rightAnchor="89.6">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </TextField>
+                  <PasswordField fx:id="su_password" layoutX="90.0" layoutY="304.0" prefHeight="28.0" prefWidth="220.0" promptText="Password" style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-border-radius: 10px; -fx-text-inner-color: #000;" AnchorPane.leftAnchor="90.0" AnchorPane.rightAnchor="89.60000000000002">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </PasswordField>
+                  <Button fx:id="su_signup" layoutX="145.0" layoutY="364.0" mnemonicParsing="false" onAction="#signup" prefHeight="44.0" prefWidth="110.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #662d60); -fx-background-radius: 20px; -fx-cursor: hand;" text="SignUp" textFill="WHITE" AnchorPane.bottomAnchor="92.0" AnchorPane.leftAnchor="144.79999999999998" AnchorPane.rightAnchor="144.79999999999998">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Button>
+                  <Hyperlink fx:id="login_acc" layoutX="125.0" layoutY="449.0" onAction="#changeForm" prefHeight="24.0" prefWidth="152.0" style="-fx-text-fill: #662d60; -fx-underline: false; -fx-border-color: transparent; -fx-underline: true" text="Login your Account?" AnchorPane.bottomAnchor="27.0">
+                     <font>
+                        <Font name="Microsoft Sans Serif" size="15.0" />
+                     </font>
+                  </Hyperlink>
+                  <TextField fx:id="su_email" layoutX="90.0" layoutY="200.0" prefHeight="28.0" prefWidth="220.0" promptText="Email Address" style="-fx-background-color: transparent; -fx-background-radius: 10px; -fx-border-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-border-radius: 10px; -fx-text-inner-color: #000;" AnchorPane.leftAnchor="90.0" AnchorPane.rightAnchor="89.60000000000002" AnchorPane.topAnchor="200.0">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </TextField>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

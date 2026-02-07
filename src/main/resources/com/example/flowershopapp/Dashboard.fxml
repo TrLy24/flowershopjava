@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.chart.AreaChart?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.flowershopapp.DashboardController">
+
+    <children>
+        <AnchorPane fx:id="main_form" prefHeight="200.0" prefWidth="200.0">
+            <children>
+                <BorderPane layoutX="214.0" layoutY="133.0" prefHeight="800.0" prefWidth="1200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <top>
+                        <AnchorPane prefHeight="58.0" prefWidth="1200.0" style="-fx-background-color: #efefef; -fx-border-color: #000; -fx-border-width: .2px .4px .4px .4px;" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane prefHeight="46.0" prefWidth="1200.0" style="-fx-border-width: .4px .4px .2px .4px; -fx-background-color: #ffff; -fx-border-color: #000;" AnchorPane.bottomAnchor="12.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <FontAwesomeIconView glyphName="LEAF" layoutX="14.0" layoutY="30.0" size="22" />
+                                        <Label layoutX="42.0" layoutY="15.0" text="Fresh Flower Shop Mangement Application">
+                                            <font>
+                                                <Font name="Arial Bold" size="14.0" />
+                                            </font>
+                                        </Label>
+                                        <Button fx:id="close" layoutX="1142.0" layoutY="7.0" mnemonicParsing="false" onAction="#close" prefHeight="30.0" prefWidth="54.0" style="-fx-background-color: transparent; -fx-cursor: hand;" AnchorPane.rightAnchor="2.0" AnchorPane.topAnchor="7.0">
+                                 <graphic>
+                                              <FontAwesomeIconView glyphName="CLOSE" size="18" />
+                                 </graphic></Button>
+                                        <Button fx:id="mininize" layoutX="1089.0" layoutY="8.0" mnemonicParsing="false" onAction="#minimize" prefHeight="30.0" prefWidth="54.0" style="-fx-background-color: transparent;">
+                                 <graphic>
+                                              <FontAwesomeIconView glyphName="MINUS" size="15" />
+                                 </graphic></Button>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </top>
+                    <left>
+                        <AnchorPane prefHeight="753.0" prefWidth="274.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane layoutX="-1.0" prefHeight="749.0" prefWidth="273.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-background-radius: 5px; -fx-border-radius: 5px;" AnchorPane.bottomAnchor="12.799999999999955" AnchorPane.leftAnchor="-1.0" AnchorPane.rightAnchor="0.19999999999998863" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <FontAwesomeIconView fill="WHITE" glyphName="USER" layoutX="92.0" layoutY="145.0" size="130" />
+                                        <Label layoutX="80.0" layoutY="164.0" text="Welcome," textFill="WHITE">
+                                            <font>
+                                                <Font name="Bell MT Bold" size="28.0" />
+                                            </font>
+                                        </Label>
+                                        <Label alignment="CENTER" layoutX="-1.0" layoutY="196.0" prefHeight="30.0" prefWidth="276.0" text="Fresh Flower Shop DL" textFill="WHITE">
+                                            <font>
+                                                <Font name="Bell MT Bold" size="24.0" />
+                                            </font>
+                                        </Label>
+                                        <Line endX="92.9000244140625" layoutX="155.0" layoutY="243.0" startX="-126.29998779296875" />
+                                        <Button fx:id="Employees_btn" layoutX="31.0" layoutY="375.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="214.0" style="-fx-background-color: transparent; -fx-alignment: CENTER-LEFT;" text="Employees" textFill="WHITE">
+                                            <graphic>
+                                                <FontAwesomeIconView glyphName="USERS" size="25" />
+                                            </graphic>
+                                            <font>
+                                                <Font name="Arial" size="22.0" />
+                                            </font>
+                                        </Button>
+                                        <Button fx:id="AF_btn" layoutX="32.0" layoutY="321.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="224.0" style="-fx-background-color: transparent; -fx-alignment: CENTER-LEFT;" text="Available Flower" textFill="WHITE">
+                                            <graphic>
+                                                <FontAwesomeIconView glyphName="CHECK_CIRCLE" size="25" />
+                                            </graphic>
+                                            <font>
+                                                <Font name="Arial" size="22.0" />
+                                            </font>
+                                        </Button>
+                                        <Button fx:id="Income_btn" layoutX="31.0" layoutY="425.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="42.0" prefWidth="214.0" style="-fx-background-color: transparent; -fx-alignment: CENTER-LEFT;" text="Income" textFill="WHITE">
+                                            <graphic>
+                                                <FontAwesomeIconView glyphName="MONEY" size="25" />
+                                            </graphic>
+                                            <font>
+                                                <Font name="Arial" size="22.0" />
+                                            </font>
+                                        </Button>
+                                        <Button fx:id="logout" layoutX="144.0" layoutY="714.0" minWidth="42.0" mnemonicParsing="false" onAction="#logout" prefHeight="26.0" prefWidth="54.0" style="-fx-background-color: transparent;" AnchorPane.bottomAnchor="1.2000000000000455" AnchorPane.leftAnchor="144.0" AnchorPane.rightAnchor="86.39999999999998" AnchorPane.topAnchor="714.0">
+                                 <graphic>
+                                                <FontAwesomeIconView fill="WHITE" glyphName="SIGN_OUT" size="25" />
+                                 </graphic></Button>
+                                        <Label layoutX="185.0" layoutY="718.0" text="Sign Out" textFill="WHITE">
+                                            <font>
+                                                <Font name="Arial" size="18.0" />
+                                            </font>
+                                        </Label>
+                              <Button fx:id="sell_btn" layoutX="30.0" layoutY="474.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="214.0" style="-fx-background-color: transparent; -fx-alignment: CENTER-LEFT;" text="Sell" textFill="WHITE">
+                                 <graphic>
+                                    <FontAwesomeIconView glyphName="SHOPPING_CART" size="25" />
+                                 </graphic>
+                                 <font>
+                                    <Font name="Arial" size="22.0" />
+                                 </font>
+                              </Button>
+                              <Button fx:id="customer_btn" layoutX="30.0" layoutY="524.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="42.0" prefWidth="214.0" style="-fx-background-color: transparent; -fx-alignment: CENTER-LEFT;" text="Customers" textFill="WHITE">
+                                 <graphic>
+                                    <FontAwesomeIconView glyphName="USERS" size="25" />
+                                 </graphic>
+                                 <font>
+                                    <Font name="Arial" size="22.0" />
+                                 </font>
+                              </Button>
+                              <Button fx:id="home_btn" layoutX="30.0" layoutY="273.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="40.0" prefWidth="214.0" style="-fx-background-color: transparent; -fx-alignment: CENTER-LEFT;" text="Home" textFill="WHITE">
+                                 <graphic>
+                                    <FontAwesomeIconView glyphName="HOME" size="25" />
+                                 </graphic>
+                                 <font>
+                                    <Font name="Arial" size="22.0" />
+                                 </font>
+                              </Button>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </left>
+                    <center>
+                        <AnchorPane prefHeight="730.0" prefWidth="926.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <AnchorPane fx:id="AF_form" layoutX="206.0" layoutY="171.0" prefHeight="762.0" prefWidth="926.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane fx:id="AF_main" layoutX="14.0" layoutY="11.0" prefHeight="724.0" prefWidth="291.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;">
+                                            <children>
+                                                <Label layoutX="48.0" layoutY="202.0" prefHeight="19.0" prefWidth="75.0" text="Flower ID :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="AF_flowerid" layoutX="50.0" layoutY="232.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <Label layoutX="52.0" layoutY="273.0" text="Flower Name :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <Label layoutX="48.0" layoutY="332.0" text="Status :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <Label layoutX="53.0" layoutY="392.0" prefHeight="19.0" prefWidth="42.0" text="Price :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="AF_flowername" layoutX="50.0" layoutY="292.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <ComboBox fx:id="AF_status" layoutX="49.0" layoutY="351.0" onAction="#availableFlowersStatus" prefHeight="30.0" prefWidth="200.0" promptText="Choose..." />
+                                                <Button fx:id="AF_updateBtn" layoutX="177.0" layoutY="573.0" mnemonicParsing="false" onAction="#availableFlowersUpdate" prefHeight="44.0" prefWidth="82.0" style="-fx-background-color: #914646; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Update" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="AF_clearBtn" layoutX="45.0" layoutY="646.0" mnemonicParsing="false" onAction="#availableFlowersClear" prefHeight="45.0" prefWidth="83.0" style="-fx-background-color: #231757; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Clear" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button fx:id="AF_deleteBtn" layoutX="177.0" layoutY="646.0" mnemonicParsing="false" onAction="#availableFlowersDelete" prefHeight="46.0" prefWidth="82.0" style="-fx-background-color: #256e63; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Delete" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <TextField fx:id="AF_price" layoutX="49.0" layoutY="411.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <Button fx:id="AF_addbtn" layoutX="46.0" layoutY="571.0" mnemonicParsing="false" onAction="#availableFlowersAdd" prefHeight="47.0" prefWidth="82.0" style="-fx-background-color: #16428e; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Add" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                    <AnchorPane layoutX="88.0" layoutY="14.0" prefHeight="150.0" prefWidth="130.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;">
+                                       <children>
+                                          <ImageView fx:id="AF_image" fitHeight="130.0" fitWidth="130.0" layoutX="2.0" layoutY="-2.0" onDragDetected="#availableFlowersInsertImage" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+                                          <Button fx:id="AF_import" layoutX="1.6" layoutY="134.0" mnemonicParsing="false" onAction="#availableFlowersInsertImage" prefHeight="30.0" prefWidth="110.0" style="-fx-border-color: #ffffff;" text="Import" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" />
+                                       </children>
+                                    </AnchorPane>
+                                    <Label layoutX="50.0" layoutY="452.0" text="Quantity :">
+                                       <font>
+                                          <Font name="Tahoma" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="AF_quantity" layoutX="49.0" layoutY="471.0" prefHeight="30.0" prefWidth="200.0">
+                                       <font>
+                                          <Font name="Tahoma" size="15.0" />
+                                       </font>
+                                    </TextField>
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="311.0" layoutY="11.0" prefHeight="724.0" prefWidth="600.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 10px;">
+                                            <children>
+                                                <TableView fx:id="AF_tableview" layoutX="14.0" layoutY="71.0" onMouseClicked="#availableFlowersSelect" prefHeight="637.0" prefWidth="571.0" style="-fx-padding: 0px; -fx-background-color: transparent; -fx-border-color: #000; -fx-background-radius: 5px; -fx-border-radius: 5px; -fx-alignment: CENTER;">
+                                                    <columns>
+                                                        <TableColumn fx:id="AF_col_flowerid" prefWidth="84.00006103515625" text="Flower ID" />
+                                                        <TableColumn fx:id="AF_col_flowername" prefWidth="141.59994506835938" text="Flower Name" />
+                                          <TableColumn fx:id="AF_col_status" minWidth="4.800048828125" prefWidth="108.79998779296875" text="Status" />
+                                                        <TableColumn fx:id="AF_col_quantity" prefWidth="116.79998779296875" text="Quantity" />
+                                          <TableColumn fx:id="AF_col_price" prefWidth="120.80010986328125" text="Price (VND)" />
+                                                    </columns>
+                                                </TableView>
+                                                <TextField fx:id="AF_search" layoutX="45.0" layoutY="21.0" onAction="#availableFlowersSearch" prefHeight="27.0" prefWidth="384.0" promptText="Search">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <FontAwesomeIconView glyphName="SEARCH" layoutX="14.0" layoutY="40.0" size="20" text="" />
+                                            </children>
+                                        </AnchorPane>
+                                    </children>
+                                </AnchorPane>
+                                <AnchorPane fx:id="Employees_form" layoutX="135.0" layoutY="129.0" prefHeight="741.6" prefWidth="916.8" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                    <children>
+                                        <AnchorPane layoutX="36.0" layoutY="14.0" prefHeight="279.0" prefWidth="855.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;">
+                                            <children>
+                                                <Label layoutX="68.0" layoutY="163.0" prefHeight="19.0" prefWidth="95.0" text="Date of birth :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="E_Identification" layoutX="179.0" layoutY="45.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <Label layoutX="69.0" layoutY="107.0" text="Name :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <Label layoutX="461.0" layoutY="51.0" text="Gender :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <Label layoutX="67.0" layoutY="50.0" text="Identification :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="E_name" layoutX="179.0" layoutY="102.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <TextField fx:id="E_phone" layoutX="574.0" layoutY="102.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <ComboBox fx:id="E_gender" layoutX="574.0" layoutY="46.0" onAction="#employeesGender" prefHeight="30.0" prefWidth="200.0" promptText="Choose..." />
+                                                <Button layoutX="76.0" layoutY="209.0" mnemonicParsing="false" onAction="#employeesAdd" prefHeight="47.0" prefWidth="82.0" style="-fx-background-color: #16428e; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Add" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button layoutX="269.0" layoutY="211.0" mnemonicParsing="false" onAction="#employeesUpdate" prefHeight="44.0" prefWidth="82.0" style="-fx-background-color: #914646; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Update" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button layoutX="682.0" layoutY="210.0" mnemonicParsing="false" onAction="#employeesClear" prefHeight="45.0" prefWidth="83.0" style="-fx-background-color: #231757; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Clear" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Button layoutX="473.0" layoutY="210.0" mnemonicParsing="false" onAction="#employeesDelete" prefHeight="46.0" prefWidth="82.0" style="-fx-background-color: #256e63; -fx-border-radius: 10px; -fx-border-color: #000; -fx-background-radius: 10px;" text="Delete" textFill="WHITE">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </Button>
+                                                <Label layoutX="461.0" layoutY="107.0" text="Phone number :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                                <TextField fx:id="E_email" layoutX="574.0" layoutY="158.0" prefHeight="30.0" prefWidth="200.0">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <Label layoutX="461.0" layoutY="163.0" text="Email address :">
+                                                    <font>
+                                                        <Font name="Tahoma" size="15.0" />
+                                                    </font>
+                                                </Label>
+                                    <DatePicker fx:id="E_dateofbirth" layoutX="179.0" layoutY="160.0" prefHeight="28.0" prefWidth="203.0" />
+                                            </children>
+                                        </AnchorPane>
+                                        <AnchorPane layoutX="33.0" layoutY="311.0" prefHeight="422.0" prefWidth="862.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 10px;">
+                                            <children>
+                                                <TableView fx:id="E_tableview" layoutX="15.0" layoutY="48.0" onMouseClicked="#employeeSelect" prefHeight="359.0" prefWidth="831.0" style="-fx-padding: 0px; -fx-background-color: transparent; -fx-border-color: #000; -fx-background-radius: 2px; -fx-border-radius: 2px; -fx-alignment: CENTER;">
+                                                    <columns>
+                                                        <TableColumn fx:id="E_col_identification" prefWidth="148.80001831054688" text="Identification" />
+                                                        <TableColumn fx:id="E_col_name" prefWidth="174.39999389648438" text="Name" />
+                                                        <TableColumn fx:id="E_col_dateofbirth" prefWidth="115.20001220703125" text="Date_of_birth " />
+                                                        <TableColumn fx:id="E_col_gender" prefWidth="94.39996337890625" text="Gender" />
+                                                        <TableColumn fx:id="E_col_phonenumber" prefWidth="127.2000732421875" text="Phone number" />
+                                                        <TableColumn fx:id="E_col_email" prefWidth="168.00004882812505" text="Email address" />
+                                                    </columns>
+                                                </TableView>
+                                                <TextField fx:id="E_search" layoutX="51.0" layoutY="13.0" onAction="#employeesSearch" prefHeight="26.0" prefWidth="534.0" promptText="Search">
+                                                    <font>
+                                                        <Font name="Arial" size="15.0" />
+                                                    </font>
+                                                </TextField>
+                                                <FontAwesomeIconView glyphName="SEARCH" layoutX="23.0" layoutY="34.0" size="20" />
+                                            </children>
+                                        </AnchorPane>
+                                    </children>
+                                </AnchorPane>
+                        <AnchorPane fx:id="menu_form" layoutX="235.0" layoutY="330.0" prefHeight="751.0" prefWidth="926.0" visible="false" AnchorPane.bottomAnchor="11.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="17.0" layoutY="23.0" prefHeight="703.0" prefWidth="526.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;">
+                                 <children>
+                                    <ScrollPane fx:id="menu_scroll" layoutX="14.0" layoutY="14.0" prefHeight="676.0" prefWidth="497.0">
+                                       <content>
+                                          <GridPane fx:id="menu_grid" prefHeight="37.0" prefWidth="118.0">
+                                            <columnConstraints>
+                                              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                            </columnConstraints>
+                                          </GridPane>
+                                       </content>
+                                    </ScrollPane>
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="562.0" layoutY="24.0" prefHeight="702.0" prefWidth="344.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;">
+                                 <children>
+                                    <TableView fx:id="menu_tableview" layoutX="15.0" layoutY="29.0" onMouseClicked="#menuSelectOrder" prefHeight="318.0" prefWidth="314.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;">
+                                      <columns>
+                                        <TableColumn fx:id="menu_col_name" prefWidth="101.60003662109375" text="Name" />
+                                        <TableColumn fx:id="menu_col_quantity" prefWidth="101.59991455078125" text="Quantity" />
+                                          <TableColumn fx:id="menu_col_price" prefWidth="108.800048828125" text="Price(VND)" />
+                                      </columns>
+                                    </TableView>
+                                    <Label layoutX="86.0" layoutY="397.0" text="Total :">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="menu_total" layoutX="148.0" layoutY="397.0" prefHeight="27.0" prefWidth="143.0" text="\$0.0">
+                                       <font>
+                                          <Font name="System Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label layoutX="71.0" layoutY="432.0" text="Amout :">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="menu_amount" layoutX="145.0" layoutY="433.0" onAction="#menuAmount" />
+                                    <Label layoutX="63.0" layoutY="473.0" text="Balance :">
+                                       <font>
+                                          <Font size="18.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="menu_balance" layoutX="148.0" layoutY="473.0" prefHeight="27.0" prefWidth="143.0" text="\$0.0">
+                                       <font>
+                                          <Font name="System Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Button layoutX="30.0" layoutY="529.0" mnemonicParsing="false" onAction="#menuPayBtn" prefHeight="43.0" prefWidth="284.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #ff69b4);" text="Pay" textFill="WHITE">
+                                       <font>
+                                          <Font name="Arial" size="17.0" />
+                                       </font>
+                                    </Button>
+                                    <Button layoutX="30.0" layoutY="614.0" mnemonicParsing="false" onAction="#menuRemoveBtn" prefHeight="43.0" prefWidth="127.0" style="-fx-background-color: #690c4d;" text="Remove" textFill="WHITE">
+                                       <font>
+                                          <Font size="16.0" />
+                                       </font>
+                                    </Button>
+                                    <Button fx:id="menu_reciept" layoutX="186.0" layoutY="614.0" mnemonicParsing="false" onAction="#generateReceipt" prefHeight="43.0" prefWidth="127.0" style="-fx-background-color: #7f3ba6;" text="Reciept" textFill="WHITE">
+                                       <font>
+                                          <Font size="16.0" />
+                                       </font>
+                                    </Button>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="Income_form" layoutX="152.0" layoutY="181.0" prefHeight="762.4" prefWidth="925.6" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="16.0" layoutY="232.0" prefHeight="506.0" prefWidth="482.0" style="-fx-background-color: #ffff; -fx-background-radius: 8px; -fx-border-radius: 8px; -fx-border-color: #000;">
+                                 <children>
+                                    <AreaChart fx:id="home_chart" layoutX="-9.0" layoutY="22.0" prefHeight="462.0" prefWidth="482.0" title="Income Data Chart ">
+                                      <xAxis>
+                                        <CategoryAxis side="BOTTOM" />
+                                      </xAxis>
+                                      <yAxis>
+                                        <NumberAxis side="LEFT" />
+                                      </yAxis>
+                                    </AreaChart>
+                                 </children>
+                              </AnchorPane>
+                                      <AnchorPane prefHeight="200.0" prefWidth="894.0" style="-fx-background-color: #ffff; -fx-background-radius: 8px; -fx-border-radius: 8px; -fx-border-color: #000;" AnchorPane.bottomAnchor="548.4" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="17.0" AnchorPane.topAnchor="14.0">
+                                 <children>
+                                    <AnchorPane layoutX="26.0" layoutY="16.0" prefHeight="161.0" prefWidth="260.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-background-radius: 8px; -fx-border-radius: 8px;">
+                                       <children>
+                                          <FontAwesomeIconView fill="WHITE" glyphName="LEAF" layoutX="14.0" layoutY="102.0" size="60" />
+                                          <Label layoutX="54.0" layoutY="126.0" text="Available Flowers" textFill="#fffefe">
+                                             <font>
+                                                <Font name="Arial Bold" size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="home_available" alignment="CENTER_RIGHT" layoutX="176.0" layoutY="12.0" prefHeight="23.0" prefWidth="70.0" text="0" textFill="WHITE">
+                                             <font>
+                                                <Font name="Arial Bold" size="20.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                    <AnchorPane layoutX="317.0" layoutY="17.0" prefHeight="161.0" prefWidth="260.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-background-radius: 8px; -fx-border-radius: 8px;">
+                                       <children>
+                                          <FontAwesomeIconView fill="WHITE" glyphName="MONEY" layoutX="14.0" layoutY="102.0" size="60" />
+                                          <Label layoutX="74.0" layoutY="126.0" text="Total Income" textFill="#fffefe">
+                                             <font>
+                                                <Font name="Arial Bold" size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="home_totalincome" alignment="CENTER_RIGHT" layoutX="112.0" layoutY="14.0" prefHeight="23.0" prefWidth="138.0" text="0 VND" textFill="WHITE">
+                                             <font>
+                                                <Font name="Arial Bold" size="20.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                    <AnchorPane layoutX="606.0" layoutY="18.0" prefHeight="161.0" prefWidth="260.0" style="-fx-background-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-background-radius: 8px; -fx-border-radius: 8px;">
+                                       <children>
+                                          <FontAwesomeIconView fill="WHITE" glyphName="USERS" layoutX="14.0" layoutY="102.0" size="60" />
+                                          <Label layoutX="58.0" layoutY="126.0" text="Total Customers" textFill="#fffefe">
+                                             <font>
+                                                <Font name="Arial Bold" size="18.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="home_totalcustomers" alignment="CENTER_RIGHT" layoutX="194.0" layoutY="11.0" prefHeight="23.0" prefWidth="59.0" text="0" textFill="WHITE">
+                                             <font>
+                                                <Font name="Arial Bold" size="20.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                 </children>
+                                      </AnchorPane>
+                              <AnchorPane layoutX="508.0" layoutY="232.0" prefHeight="506.0" prefWidth="403.0" style="-fx-background-color: #ffff; -fx-background-radius: 8px; -fx-border-radius: 8px; -fx-border-color: #000;">
+                                 <children>
+                                    <BarChart fx:id="home_chartcustomer" layoutX="-9.0" layoutY="23.0" prefHeight="462.0" prefWidth="410.0" title="Customers Data Chart ">
+                                       <xAxis>
+                                          <CategoryAxis side="BOTTOM" />
+                                       </xAxis>
+                                       <yAxis>
+                                          <NumberAxis prefHeight="403.0" prefWidth="23.0" side="LEFT" />
+                                       </yAxis>
+                                    </BarChart>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="customer_form" prefHeight="762.4" prefWidth="925.6" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="23.0" layoutY="31.0" prefHeight="350.0" prefWidth="363.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: #000; -fx-border-radius: 8px;" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+                                 <children>
+                                    <TableView fx:id="C_tableview" layoutX="30.0" layoutY="241.0" prefHeight="200.0" prefWidth="454.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8px; -fx-border-color: linear-gradient(to bottom right, #8b3a62, #ff69b4); -fx-border-radius: 8px;" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="50.0">
+                                      <columns>
+                                        <TableColumn fx:id="C_col_ID" prefWidth="61.60000538825989" text="ID" />
+                                        <TableColumn fx:id="C_col_customerID" minWidth="0.0" prefWidth="128.79999542236328" text="CustomerID" />
+                                          <TableColumn fx:id="C_col_flowerID" minWidth="0.0" prefWidth="121.59996032714844" text="FlowerID" />
+                                          <TableColumn fx:id="C_col_flowername" minWidth="0.0" prefWidth="147.19998168945312" text="FlowerName" />
+                                          <TableColumn fx:id="C_col_quantity" minWidth="0.0" prefWidth="111.2000732421875" text="Quantity" />
+                                          <TableColumn fx:id="C_col_price" minWidth="0.0" prefWidth="116.80010986328125" text="Price" />
+                                          <TableColumn fx:id="C_col_date" minWidth="0.0" prefWidth="135.19989013671875" text="Date" />
+                                      </columns>
+                                    </TableView>
+                                    <Label layoutX="31.0" layoutY="14.0" text="Customers">
+                                       <font>
+                                          <Font name="Gill Sans MT Bold" size="24.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="Home_form" layoutX="263.0" layoutY="101.0" prefHeight="762.4" prefWidth="925.6" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane layoutX="263.0" layoutY="223.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-radius: 10px; -fx-border-radius: 10px; -fx-background-color: #ffffff; -fx-border-color: #000;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                 <children>
+                                    <ImageView fx:id="home_img" fitHeight="754.0" fitWidth="926.0" onDragDetected="#homeFlowersInsertImage" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0" AnchorPane.topAnchor="0.0" />
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </center>
+                </BorderPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>
